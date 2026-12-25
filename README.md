@@ -1,2 +1,2 @@
 # balatro
-balatro web port from truffled 
+balatro web port from truffled!
